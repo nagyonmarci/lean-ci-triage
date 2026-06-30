@@ -1,0 +1,3 @@
+[submodule "languages/claude-code-best-practices"]
+	path = languages/claude-code-best-practices
+	url = https://github.com/MuhammadUsmanGM/claude-code-best-practices
